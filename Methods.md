@@ -1,8 +1,3 @@
-* `Observable<File> createFileFromUri(final Context context, final Uri data);`
-* `Observable<Bitmap> getThumbnail(Context context, Uri uri);`
-* `Observable<Bitmap> getThumbnail(Context context, Uri uri, int requiredWidth, int requiredHeight);`
-* `Observable<Bitmap> getThumbnail(Context context, Uri uri, int requiredWidth, int requiredHeight, int kind);`
-* `Observable<Boolean> clearCachingDirectory();`
 * `Observable<String> getFileExtension(final String fileName);`
 * `Observable<Boolean> ifExists(final String path);`
 * `Observable<Bitmap> getThumbnail(String filePath);`
